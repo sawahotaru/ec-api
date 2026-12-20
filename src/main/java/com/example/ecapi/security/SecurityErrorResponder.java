@@ -1,6 +1,7 @@
 package com.example.ecapi.security;
 
-import com.fasterxml.jackson.databind.ObjectMapper;
+import tools.jackson.databind.ObjectMapper;
+import tools.jackson.databind.json.JsonMapper;
 import jakarta.servlet.http.HttpServletRequest;
 import jakarta.servlet.http.HttpServletResponse;
 import java.io.IOException;
@@ -41,7 +42,7 @@ public class SecurityErrorResponder implements AuthenticationEntryPoint, AccessD
      * コンテナの {@code ObjectMapper} をコンストラクタで要求すると起動そのものが失敗する
      * （実際に踏んだ）。書くのは固定の4フィールドだけなので、共有設定は要らない。
      */
-    private final ObjectMapper objectMapper = new ObjectMapper();
+    private final ObjectMapper objectMapper = JsonMapper.builder().build();
 
     /** 未認証（資格情報が無い・壊れている・期限切れ）。 */
     @Override
