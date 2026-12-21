@@ -2,7 +2,7 @@
 
 ECサイトに必要な主要機能を一通り備えた、コンパクトな実装です。認証（JWT）、商品・カテゴリ管理、カート、ゲスト購入、在庫予約、消費税計算、注文、Stripeのテスト決済、管理機能を備えたREST APIと、それらを利用する素のHTML/CSS/JavaScript製のストアフロントを同梱しています。商品詳細ページと管理パネルも用意しており、Swagger UIと実際の画面の両方から動作を試せます。
 
-**▶ 公開デモ: <https://lab.4510.be/ec/>** （API 仕様は <https://lab.4510.be/ec/swagger-ui.html>）
+**▶ 公開デモ: <https://lab.4510.be/ec/>** （API 仕様の画面は公開環境では出していません。手元で起動すると `/swagger-ui.html` で見られます → [ローカルで動かす](#a-docker-単体h2-インメモリ最速)）
 
 ![ストアフロント](assets/screenshot.jpg)
 
